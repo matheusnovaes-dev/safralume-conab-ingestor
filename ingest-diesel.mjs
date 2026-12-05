@@ -10,8 +10,9 @@ if (DRY_RUN) {
 const supabase = DRY_RUN ? null : createClient(SUPABASE_URL, SUPABASE_SERVICE_ROLE_KEY);
 
 const UA = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36";
+// 05/12/2026: a ANP mudou a página de /precos/ para /arquivos-precos/ (a antiga dá 404) e o diesel ficou parado desde a semana de 08-14/11.
 const LISTAGEM_URL =
-  "https://www.gov.br/anp/pt-br/assuntos/precos-e-defesa-da-concorrencia/precos/levantamento-de-precos-de-combustiveis-ultimas-semanas-pesquisadas";
+  "https://www.gov.br/anp/pt-br/assuntos/precos-e-defesa-da-concorrencia/arquivos-precos/levantamento-de-precos-de-combustiveis-ultimas-semanas-pesquisadas";
 
 // Nome oficial (maiúsculo, sem sigla) -> UF. A planilha da ANP usa o nome
 // completo do estado, não a sigla que o resto do app usa.
